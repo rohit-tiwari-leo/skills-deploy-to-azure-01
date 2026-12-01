@@ -1,4 +1,5 @@
 name: Configure the Azure environment
+name: Configure Azure environment
 
 on:
   pull_request:
